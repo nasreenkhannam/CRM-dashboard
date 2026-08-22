@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GVK One Mall CRM Dashboard</title>
+  <meta name="description" content="Retail property CRM dashboard for GVK One Mall, Hyderabad." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/charts.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand-card">
+        <div class="brand-mark">GVK</div>
+        <div>
+          <p class="eyebrow">Mall CRM</p>
+          <h1>GVK One</h1>
+          <p class="muted">Banjara Hills, Hyderabad</p>
+        </div>
+      </div>
+
+      <nav class="nav-group" aria-label="Primary">
+        <button class="nav-item active" data-view="overview">Overview</button>
+        <button class="nav-item" data-view="tenants">Tenants</button>
+        <button class="nav-item" data-view="shoppers">Shoppers</button>
+        <button class="nav-item" data-view="operations">Operations</button>
+        <button class="nav-item" data-view="reports">Reports</button>
+      </nav>
+
+      <div class="sidebar-card">
+        <div class="mini-stat">
+          <span>Occupancy</span>
+          <strong>89%</strong>
+        </div>
+        <div class="mini-stat">
+          <span>Active units</span>
+          <strong>32 / 36</strong>
+        </div>
+        <div class="mini-stat">
+          <span>Open issues</span>
+          <strong>12</strong>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-stage">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Luxury retail property CRM</p>
+          <h2>Executive command center</h2>
+        </div>
+
+        <div class="topbar-actions">
+          <label class="field compact">
+            <span>Logged in as</span>
+            <select id="roleSwitcher"></select>
+          </label>
+          <button id="themeToggle" class="icon-button" type="button" aria-label="Toggle dark mode">◐</button>
+          <div class="notification-pill" id="notificationCount">0 alerts</div>
+        </div>
+      </header>
+
+      <main class="content-grid">
+        <section id="overview" class="view active" aria-labelledby="overview-title"></section>
+        <section id="tenants" class="view" aria-labelledby="tenants-title"></section>
+        <section id="shoppers" class="view" aria-labelledby="shoppers-title"></section>
+        <section id="operations" class="view" aria-labelledby="operations-title"></section>
+        <section id="reports" class="view" aria-labelledby="reports-title"></section>
+      </main>
+    </div>
+  </div>
+
+  <div class="modal-backdrop hidden" id="modalBackdrop" role="presentation">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close modal">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>/
+</body>
+</html>
